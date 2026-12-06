@@ -89,7 +89,33 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mut);font-siz
 .lg{transform-box:fill-box;transform-origin:50% 0;animation:step .6s ease-in-out infinite alternate}.lg.l2{animation-direction:alternate-reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
 .gr{transform-box:fill-box;transform-origin:50% 50%;animation:spin 8s linear infinite}.gr.rv{animation-direction:reverse}
-@media (prefers-reduced-motion:reduce){.vn,.wk,.pk,.hold,.lg,.gr{animation:none}.vn{transform:translateX(300px)}.wk{transform:translateX(214px)}.hold{opacity:0}}
+@keyframes go{from{transform:translate(0,0)}to{transform:translate(var(--dx),var(--dy))}}
+.dv{animation:go 3.6s ease-in-out infinite alternate}
+@keyframes ring{from{transform:scale(.15);opacity:.9}to{transform:scale(1);opacity:0}}
+.rng{transform-box:fill-box;transform-origin:center;animation:ring 4s ease-out infinite}
+@keyframes sweep{from{transform:translateX(-30px)}to{transform:translateX(830px)}}
+.sw{animation:sweep 8s linear infinite}
+@keyframes tick{0%,2%{opacity:0}6%,88%{opacity:1}96%,100%{opacity:0}}
+.tk{animation:tick var(--p,6s) linear infinite backwards}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.pp{animation:bob 1.3s ease-in-out infinite}
+@keyframes grow{0%{transform:scaleX(0)}40%,90%{transform:scaleX(var(--w))}100%{transform:scaleX(0)}}
+.bf{transform-box:fill-box;transform-origin:0 50%;animation:grow 6s ease-out infinite}
+@keyframes shrink{0%,10%{transform:scaleY(1)}60%,90%{transform:scaleY(var(--h))}100%{transform:scaleY(1)}}
+.sh{transform-box:fill-box;transform-origin:50% 100%;animation:shrink 6s ease-in-out infinite}
+@keyframes vdrive{0%{transform:translateX(-110px)}50%,72%{transform:translateX(500px)}100%{transform:translateX(900px)}}
+.vd{animation:vdrive 8s ease-in-out infinite}
+@keyframes wpk{0%,20%{opacity:1}30%,100%{opacity:0}}
+.wp{animation:wpk 8s linear infinite}
+@keyframes gpk{0%,28%{opacity:0;transform:translateY(-10px)}36%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.gp{animation:gpk 8s linear infinite}
+@keyframes drop{0%,52%{opacity:0;transform:translateY(-16px)}58%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.pc{animation:drop 8s linear infinite}
+@keyframes pop{0%,58%{opacity:0;transform:scale(0)}64%{opacity:1;transform:scale(1.25)}68%,92%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.ck2{transform-box:fill-box;transform-origin:center;animation:pop 8s linear infinite}
+@keyframes stamp{0%,50%{opacity:0;transform:scale(2) rotate(-12deg)}56%,92%{opacity:1;transform:scale(1) rotate(-8deg)}100%{opacity:0}}
+.stp{transform-box:fill-box;transform-origin:center;animation:stamp 7s linear infinite}
+@media (prefers-reduced-motion:reduce){.ban svg *{animation:none!important}.vn{transform:translateX(300px)}.wk{transform:translateX(214px)}.hold{opacity:0}.vd{transform:translateX(500px)}.rng{opacity:.3}}
 </style>
 </head>
 <body>
@@ -179,7 +205,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mut);font-siz
 
 var EMAIL="MohamedMahrous@outlook.de";
 var GROUPS=[
-{s:"route",r:"Operations Integration Manager",d:"Amazon · Dubai · Aug 2025 – Sep 2026",t:[
+{s:"network",r:"Operations Integration Manager",d:"Amazon · Dubai · Aug 2025 – Sep 2026",t:[
  ["50%","fewer customer contacts per shipment","Down to a 0.33% contact rate; verification compliance up 40%.","How did you cut customer contacts per shipment by 50%?","He used delivery verification data to coach hub partners, which cut customer contacts per shipment by 50% to 0.33% and lifted verification compliance by 40%."],
  ["40%","fewer shipment losses","$240K saved per quarter across delivery partners.","How did you reduce shipment losses by 40%?","By redesigning the delivery authentication process and adjusting the return collection time, he reduced shipment losses across delivery partners by 40%, saving $240K a quarter."],
  ["23%","lower cost per shipment","$0.28 per shipment while moving from 5 to 6 delivery days a week.","How did you cut cost per shipment by 23%?","He redesigned fleet allocation around partner store availability, cutting cost per shipment by 23% to $0.28 while extending delivery coverage from 5 to 6 days a week."],
@@ -188,10 +214,10 @@ var GROUPS=[
  ["12%","lower quality-control cost","$500K saved per quarter.","How did you cut quality control costs by 12%?","He restructured the inventory counting strategy, analyzed defect root causes and aligned defect reduction plans across inbound and outbound workflows, cutting quality control costs by 12% ($500K per quarter)."],
  ["43%","less inventory damage","$900K lower damaged stock value per quarter.","How did you reduce inventory damage by 43%?","He restructured damage handling SOPs and optimized the damage segregation process across the site, reducing inventory damage by 43% and lowering damaged stock value by $900K per quarter."],
  ["74%","fewer reactive recount hours","Site defect rate lowered to 2.9%.","What was the bin control standard you set up?","He established a site-wide bin control standard for high-defect areas, which cut reactive recount hours by 74% and lowered the site defect rate to 2.9%."]]},
-{s:"chart",r:"Inventory and Quality Supervisor",d:"Amazon · Abu Dhabi · May 2024 – Feb 2025",t:[
+{s:"count",r:"Inventory and Quality Supervisor",d:"Amazon · Abu Dhabi · May 2024 – Feb 2025",t:[
  ["99.8%","inventory accuracy","Led 30+ people at 150+ bins per hour.","How did you lead the team to 99.8% accuracy?","He led 30+ counters and problem solvers through real-time coaching and performance reviews to reach 99.8% inventory accuracy and 150+ bins per hour."],
  ["35%","lower new-hire defect rate","Training built with Learning & Development.","What did you do to cut new-hire defects by 35%?","He partnered with Learning & Development to train new hires on defect prevention, cutting their defect rate by 35%."]]},
-{s:"van",r:"Delivery Station Liaison",d:"Amazon · Abu Dhabi · Apr 2023 – Apr 2024",t:[
+{s:"fix",r:"Delivery Station Liaison",d:"Amazon · Abu Dhabi · Apr 2023 – Apr 2024",t:[
  ["85%","of delayed shipments solved same day","By fixing location errors and last-mile problems.","How did you resolve 85% of delayed shipments the same day?","He fixed location errors and last-mile problems, which let him resolve 85% of delayed shipments the same day."],
  ["90%","preemptive delivery success","Last-mile issues fixed before they caused failed deliveries.","How did you reach 90% preemptive delivery success?","He resolved last-mile issues before they caused failed deliveries, reaching a 90% preemptive delivery success rate."]]}
 ];
@@ -251,21 +277,30 @@ function Ln(a,b,c,d,w,f){return '<line x1="'+a+'" y1="'+b+'" x2="'+c+'" y2="'+d+
 function van(x,y){return R(x,y-30,64,30,"#fff")+R(x+8,y-22,36,6,"#f2711c")+R(x+64,y-20,24,20,"#f2711c")+R(x+70,y-16,12,8,NV)+Ci(x+16,y+2,7,NV)+Ci(x+72,y+2,7,NV)}
 function pin(x,y){return '<path d="M'+x+' '+y+'l-9-18a10 10 0 1 1 18 0z" fill="#e24e3b"/>'+Ci(x,y-24,4,"#fff")}
 function gear(x,y,r,rv){return '<g class="gr'+(rv?' rv':'')+'" style="animation-duration:'+(r*0.27)+'s"><circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="none" stroke="#f2711c" stroke-width="12" stroke-dasharray="9 9"/>'+Ci(x,y,r-4,"#f2711c")+Ci(x,y,r/3,SKY)+'</g>'}
+function tk(c,d,p){return '<g class="tk" style="--p:'+p+'s;animation-delay:'+d+'s">'+c+'</g>'}
+function ck(x,y){return '<circle cx="'+x+'" cy="'+y+'" r="8" fill="#2e9e5b"/><path d="M'+(x-4)+' '+y+'l3 3 5-6" stroke="#fff" stroke-width="2.5" fill="none"/>'}
 function scene(k){var s='<svg viewBox="0 0 800 120" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration">'+R(0,0,800,120,SKY),i,j,m;
  if(k=="port"){s+=R(0,104,800,16,"#3a5a8c");for(i=0;i<13;i++)for(j=0;j<=i%3;j++)s+=R(20+i*58,90-j*14,50,12,PL[(i+j)%4]);s+=Ln(620,104,620,14,6,NV)+Ln(520,14,740,14,6,NV)+Ln(520,14,620,50,2,NV)+Ln(740,14,740,70,2,NV)}
  else if(k=="warehouse"){s+=R(0,110,800,10,GR);for(i=0;i<5;i++){var x=30+i*150;s+=R(x,10,5,100,"#3a5a8c")+R(x+130,10,5,100,"#3a5a8c")+R(x,45,135,5,"#3a5a8c")+R(x,80,135,5,"#3a5a8c");[45,80,110].forEach(function(b,q){for(m=0;m<3;m++)s+=(i==1&&m==1&&q==2?RP:R)(x+8+m*40,b-18-((i*3+m*5+q)%3)*4,24+((i+m+q)*7)%14,18+((i*3+m*5+q)%3)*4,PL[(i+m+q)%4])})}s+=worker()}
  else if(k=="route"){s+=R(0,108,800,4,GR)+'<path d="M20 90 C200 20 300 110 480 60 S720 40 780 70" fill="none" stroke="'+NV+'" stroke-width="3" stroke-dasharray="8 8"/>'+pin(60,88)+pin(480,62)+pin(740,50)+'<g class="vn">'+van(0,104)+'</g>'}
  else if(k=="van"){s+=R(0,108,800,4,GR)+'<g class="vn">'+van(0,104)+'</g><g class="vn" style="animation-delay:-4.5s">'+van(0,104)+'</g>';for(i=0;i<4;i++)s+=R(215+i*22,86-(i%2)*10,18,18+(i%2)*10,PL[i]);s+=pin(700,100)+pin(380,100)}
  else if(k=="chart"){s+=R(0,108,800,4,GR);for(i=0;i<8;i++){var h=20+i*10;s+=R(60+i*80,108-h,48,h,PL[i%2])}s+=Ln(70,85,700,15,3,NV)+Ci(700,15,6,"#e24e3b")}
+ else if(k=="network"){var st=[[110,34],[230,92],[320,28],[500,96],[610,32],[720,84]];s+='<circle class="rng" cx="400" cy="70" r="140" fill="rgba(242,113,28,.12)" stroke="#f2711c" stroke-width="3"/><circle class="rng" style="animation-delay:-2s" cx="400" cy="70" r="140" fill="rgba(242,113,28,.12)" stroke="#f2711c" stroke-width="3"/>';st.forEach(function(p){s+=Ln(400,70,p[0],p[1],2,NV).replace("/>",' stroke-dasharray="5 5"/>')+R(p[0]-10,p[1]-8,20,16,"#fff")+'<polygon points="'+(p[0]-12)+','+(p[1]-8)+' '+p[0]+','+(p[1]-20)+' '+(p[0]+12)+','+(p[1]-8)+'" fill="#f2711c"/>'});s+=R(382,56,36,30,NV)+R(388,46,24,12,"#f2711c");st.forEach(function(p,n){s+='<g transform="translate(400,70)"><g class="dv" style="--dx:'+(p[0]-400)+'px;--dy:'+(p[1]-70)+'px;animation-delay:-'+(n*0.9)+'s">'+R(-8,-4,11,7,"#fff")+R(3,-3,5,6,"#f2711c")+'</g></g>'})}
+ else if(k=="count"){s+=R(0,108,800,4,GR);for(i=0;i<12;i++){var bx=40+i*62;s+=R(bx,66,46,40,"#fff")+R(bx+6,74,14,12,PL[i%4])+R(bx+24,74,14,12,PL[(i+1)%4])+R(bx+6,90,32,10,PL[(i+2)%4])+tk(ck(bx+23,56),i*0.465+0.8,6)}for(i=0;i<8;i++){var px=60+i*95;s+='<g class="pp" style="animation-delay:'+(i*0.25)+'s">'+Ci(px,22,7,"#f1c9a5")+R(px-8,29,16,16,i%2?"#f2711c":"#3a5a8c")+'</g>'}s+='<g class="sw" style="animation-duration:6s">'+R(0,14,5,94,"#e24e3b")+'</g>'}
+ else if(k=="fix"){s+=R(0,108,800,4,GR)+R(590,72,60,36,"#fff")+'<polygon points="580,72 620,44 660,72" fill="#f2711c"/>'+R(612,88,16,20,NV)+'<g class="wp">'+pin(260,100)+'<text x="260" y="60" text-anchor="middle" font-size="22" font-weight="800" fill="#e24e3b" font-family="Lexend,sans-serif">?</text></g><g class="gp"><path d="M620 40l-9-18a10 10 0 1 1 18 0z" fill="#2e9e5b"/>'+Ci(620,16,4,"#fff")+'</g><rect class="pc" x="640" y="96" width="14" height="12" fill="#f6a65a"/><g class="ck2">'+ck(690,60)+'</g><g class="vd">'+van(0,104)+'</g>'}
+ else if(k=="audit"){var bad=[2,5,8];s+=R(0,108,800,4,GR);for(i=0;i<11;i++){var ax=40+i*68,isb=bad.indexOf(i)>-1;s+=R(ax,66,48,40,isb?"#e24e3b":"#f6a65a");if(isb){s+=R(ax+22,72,5,16,"#fff")+R(ax+22,92,5,5,"#fff")+tk(R(ax,66,48,40,"#2e9e5b")+'<path d="M'+(ax+14)+' 86l8 8 14-16" stroke="#fff" stroke-width="5" fill="none"/>',(ax+54)/860*8+0.4,8)}else{s+=R(ax+6,74,36,6,"#fff")}}s+='<g class="sw"><circle cx="0" cy="46" r="18" fill="rgba(255,255,255,.55)" stroke="#16213a" stroke-width="4"/>'+Ln(13,59,30,76,6,NV)+'</g>'}
+ else if(k=="review"){s+=R(150,12,500,96,"#fff");[[28,.92],[54,.78],[80,1]].forEach(function(r,n){s+=Ln(175,r[0],260,r[0],5,"#f0c9a0")+R(290,r[0]-5,260,10,"#f0c9a0")+'<rect class="bf" style="--w:'+r[1]+';animation-delay:'+(n*0.5)+'s" x="290" y="'+(r[0]-5)+'" width="260" height="10" fill="#2e9e5b"/>'+tk(ck(590,r[0]),1.6+n*0.5,6)});[0,1,2].forEach(function(n){s+=tk('<polygon transform="translate('+(700+n*32)+',60)" points="0,-10 3,-3 10,-3 4,2 6,9 0,5 -6,9 -4,2 -10,-3 -3,-3" fill="#f6a65a"/>',2.4+n*0.5,6)});s+='<g class="pp">'+van(30,104)+'</g>'}
+ else if(k=="cost"){s+=R(0,108,800,4,GR);[[70,.8],[140,.6],[210,.4]].forEach(function(b,n){s+='<rect class="sh" style="--h:'+b[1]+';animation-delay:'+(n*0.3)+'s" x="'+b[0]+'" y="28" width="46" height="80" fill="'+PL[n%2]+'"/>'});s+=Ln(300,34,370,80,5,"#e24e3b")+'<polygon points="382,90 358,84 372,66" fill="#e24e3b"/><g class="pp">'+Ci(470,48,17,"#f6a65a")+'<text x="470" y="55" text-anchor="middle" font-size="20" font-weight="700" fill="#16213a" font-family="Lexend,sans-serif">€</text></g><circle class="rng" cx="620" cy="66" r="100" fill="rgba(242,113,28,.14)" stroke="#f2711c" stroke-width="3"/>'+Ci(620,66,9,NV);[[560,30],[690,40],[700,95],[540,92],[640,106]].forEach(function(p){s+=Ci(p[0],p[1],5,"#fff")+Ci(p[0],p[1],2,NV)})}
+ else if(k=="sop"){s+='<g class="pp">'+Ci(210,40,9,"#f1c9a5")+'<path d="M200 38a10 10 0 0 1 20 0z" fill="#f6a65a"/>'+R(200,50,20,34,"#3a5a8c")+R(203,84,6,22,NV)+R(211,84,6,22,NV)+'</g>'+R(300,8,200,104,"#fff")+R(370,2,60,14,NV);for(i=0;i<4;i++){var yy=34+i*22;s+=R(318,yy-8,14,14,SKY)+tk(ck(325,yy-1),0.8+i*0.9,7)+Ln(342,yy,480,yy,4,"#f0c9a0")}s+='<g class="stp"><rect x="560" y="40" width="110" height="44" fill="none" stroke="#e24e3b" stroke-width="4"/><text x="615" y="72" text-anchor="middle" font-size="26" font-weight="800" fill="#e24e3b" font-family="Lexend,sans-serif">SOP</text></g>'}
  else if(k=="gears"){s+=gear(150,60,30)+gear(215,88,20,1)+gear(620,50,36)+R(360,15,90,90,"#fff")+R(385,8,40,14,NV);for(i=0;i<4;i++)s+=Ln(372,42+i*16,438,42+i*16,3,"#f6a65a")}
  else if(k=="chat"){s+=R(100,20,260,44,"#f2711c")+'<polygon points="120,64 140,64 120,80" fill="#f2711c"/>'+Ci(160,42,5,"#fff")+Ci(185,42,5,"#fff")+Ci(210,42,5,"#fff")+R(420,56,280,44,NV)+'<polygon points="660,100 680,100 690,114" fill="#16213a"/>'+Ln(445,78,640,78,4,"#f6a65a")}
  return s+'</svg>'}
 
 var PROJ=[
-{s:"warehouse",t:"Inventory accuracy & defect audit",h:"Recounts and damaged stock are quietly eating your margin.",d:"I dig into your counting, damage and defect data, find where the losses start, and set a standard that keeps them from coming back.",g:"Findings, a prioritized action plan and a draft SOP.",q:"Could Mohamed help with an inventory accuracy and defect audit?",a:"Yes, this is one of the small projects he takes on: a root-cause review of counting, damage and defect data, ending in a bin-control standard and a prioritized action plan. Send a brief to MohamedMahrous@outlook.de to get started."},
-{s:"van",t:"Last-mile delivery quality review",h:"Customers shouldn’t have to chase their parcels.",d:"I analyze your delivery verification, contact and loss data, then build a coaching plan for your delivery partners.",g:"Data review, partner scorecard and coaching plan.",q:"Could Mohamed help with a last-mile delivery quality review?",a:"Yes. He reviews delivery verification, customer contact and loss data and builds a coaching plan for delivery partners. Send a brief to MohamedMahrous@outlook.de to get started."},
-{s:"route",t:"Cost per shipment & coverage analysis",h:"Every extra mile is money. Let’s make each route earn its place.",d:"I look at fleet allocation and delivery radius to lower your cost per shipment and reach more customers.",g:"Cost model and coverage recommendations.",q:"Could Mohamed help with a cost per shipment and coverage analysis?",a:"Yes. He looks at fleet allocation and delivery radius to lower cost per shipment and widen coverage. Send a brief to MohamedMahrous@outlook.de to get started."},
-{s:"chart",t:"Process standardization & training material",h:"If a process only works when one person is on shift, it isn’t a process.",d:"I turn how your best people work into SOPs, checklists and onboarding material your whole team can follow.",g:"SOP set, checklists and training outline.",q:"Could Mohamed help write SOPs and training material?",a:"Yes. He turns how the best people work into SOPs, checklists and onboarding material a whole team can follow. Send a brief to MohamedMahrous@outlook.de to get started."}];
+{s:"audit",t:"Inventory accuracy & defect audit",h:"Recounts and damaged stock are quietly eating your margin.",d:"I dig into your counting, damage and defect data, find where the losses start, and set a standard that keeps them from coming back.",g:"Findings, a prioritized action plan and a draft SOP.",q:"Could Mohamed help with an inventory accuracy and defect audit?",a:"Yes, this is one of the small projects he takes on: a root-cause review of counting, damage and defect data, ending in a bin-control standard and a prioritized action plan. Send a brief to MohamedMahrous@outlook.de to get started."},
+{s:"review",t:"Last-mile delivery quality review",h:"Customers shouldn’t have to chase their parcels.",d:"I analyze your delivery verification, contact and loss data, then build a coaching plan for your delivery partners.",g:"Data review, partner scorecard and coaching plan.",q:"Could Mohamed help with a last-mile delivery quality review?",a:"Yes. He reviews delivery verification, customer contact and loss data and builds a coaching plan for delivery partners. Send a brief to MohamedMahrous@outlook.de to get started."},
+{s:"cost",t:"Cost per shipment & coverage analysis",h:"Every extra mile is money. Let’s make each route earn its place.",d:"I look at fleet allocation and delivery radius to lower your cost per shipment and reach more customers.",g:"Cost model and coverage recommendations.",q:"Could Mohamed help with a cost per shipment and coverage analysis?",a:"Yes. He looks at fleet allocation and delivery radius to lower cost per shipment and widen coverage. Send a brief to MohamedMahrous@outlook.de to get started."},
+{s:"sop",t:"Process standardization & training material",h:"If a process only works when one person is on shift, it isn’t a process.",d:"I turn how your best people work into SOPs, checklists and onboarding material your whole team can follow.",g:"SOP set, checklists and training outline.",q:"Could Mohamed help write SOPs and training material?",a:"Yes. He turns how the best people work into SOPs, checklists and onboarding material a whole team can follow. Send a brief to MohamedMahrous@outlook.de to get started."}];
 var pg=document.getElementById("pgrid");
 PROJ.forEach(function(p){var c=el("div","card"),bn=el("div","ban");bn.dataset.s=p.s;c.appendChild(bn);var b=el("div","cb");
  b.appendChild(el("p","eyebrow",p.t));b.appendChild(el("h3",0,p.h));b.appendChild(el("p",0,p.d));
